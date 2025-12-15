@@ -22,4 +22,23 @@ public class SintonizadorFM {
         
     }
     
+    double up(){
+
+       if (frecuencia == 108){
+           frecuencia = 80;
+       }else{ frecuencia = frecuencia + 0.5;}
+        return(frecuencia);
+    }
+
+    double down(){
+    if (frecuencia == 80){
+        frecuencia = 108;
+    }else{ frecuencia = frecuencia - 0.5;}
+    return(frecuencia);
+    }
+    
+      void display(){
+        System.out.println(" SINTONIZANDO LA FRECUENCIA "+ frecuencia +" MHz");
+    }
+    
 }
